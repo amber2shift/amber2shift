@@ -1,0 +1,39 @@
+## Hi, I'm amber2shift 👋
+
+Enjoying type systems, property-based testing, and deterministic builds. Based in Perth.
+
+<table>
+<tr>
+<td valign="top" width="58%">
+
+- 🤝 Open to collaborating on open-source projects
+- 📖 Currently reading whatever the docs link to
+- 🛠️ Tinkering with side projects on weekends
+- ⚡ Fun fact: I debug faster with music on
+- ✨ I prefer boring solutions that work
+
+![FLUTTER](https://img.shields.io/badge/FLUTTER-f59e0b?style=for-the-badge) ![RIVERPOD](https://img.shields.io/badge/RIVERPOD-f59e0b?style=for-the-badge) ![DRIFT](https://img.shields.io/badge/DRIFT-f59e0b?style=for-the-badge) ![DART](https://img.shields.io/badge/DART-f59e0b?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amber2shift&theme=dracula" alt="amber2shift GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amber2shift&theme=dracula" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=amber2shift&theme=dracula&hide_border=true&background=0D1117&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b" alt="amber2shift streak" />
+
+#### Currently
+
+- 🐳 trimming container images down to the essentials
+- 🚲 evening rides when the CI pipeline is green
+- 📥 clearing out the weekend reading queue
+
+---
+
+![Followers](https://img.shields.io/github/followers/amber2shift?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40AMBER2SHIFT-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amber2shift)
+
+<sub>Take what is useful, ignore the rest.</sub>
